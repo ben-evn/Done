@@ -1,0 +1,80 @@
+:root {
+    --c-bg-dark: #111111;
+    --c-bg-light: #f7f7f7;
+    --c-text-dark: #eaeaea;
+    --c-text-light: #0f0f12;
+    --c-surface-dark-1: #151515;
+    --c-surface-dark-2: #1c1c1c;
+    --c-surface-light-1: #ffffff;
+    --c-surface-light-2: #f3f3f3;
+    --c-border-dark: rgba(255, 255, 255, 0.08);
+    --c-border-dark-strong: rgba(255, 255, 255, 0.18);
+    --c-border-light: rgba(0, 0, 0, 0.15);
+    --c-border-light-strong: rgba(0, 0, 0, 0.28);
+    --c-checkmark: #ffffff;
+  }
+  
+  html[data-theme='dark'] {
+    --c-surface-1: var(--c-surface-dark-1);
+    --c-surface-2: var(--c-surface-dark-2);
+    --c-text-1: var(--c-text-dark);
+    --c-text-2: rgba(234, 234, 234, 0.8);
+    --c-text-3: rgba(234, 234, 234, 0.55);
+    --c-border: var(--c-border-dark);
+    --c-border-strong: var(--c-border-dark-strong);
+    --c-accent-btn: var(--c-surface-2);
+    --c-btn-text: var(--c-text-1);
+  }
+  
+  html[data-theme='light'] {
+    --c-surface-1: var(--c-surface-light-1);
+    --c-surface-2: var(--c-surface-light-2);
+    --c-text-1: var(--c-text-light);
+    --c-text-2: rgba(15, 15, 18, 0.8);
+    --c-text-3: rgba(15, 15, 18, 0.55);
+    --c-border: var(--c-border-light);
+    --c-border-strong: var(--c-border-light-strong);
+    --c-accent-btn: var(--c-surface-2);
+    --c-btn-text: var(--c-text-1);
+    --c-checkmark: #0f0f12;
+    --c-checkmark-box: var(--c-checkmark-box);
+  }
+  
+
+.item.high {
+  --c-checkmark-box: #ef4444;
+}
+
+.item.medium {
+  --c-checkmark-box: #eab308;
+}
+
+.item.low {
+  --c-checkmark-box: #22c55e;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--c-surface-1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--c-border-strong);
+  border-radius: 4px;
+  transition: background 200ms ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--c-text-2);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--c-border-strong) var(--c-surface-1);
+}
+
